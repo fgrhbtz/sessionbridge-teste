@@ -1,4 +1,4 @@
-# SessionBridge — versão de testes 0.4.2 (Windows) · 0.4.1 (Mac)
+# SessionBridge — versão de testes 0.5.3 (Windows) · 0.4.1 (Mac)
 
 Produção musical a distância: quem hospeda roda a DAW (FL Studio, Ableton...) e recebe até 4 visitantes; quem visita vê a janela da DAW, ouve o master em estéreo, conversa por voz, câmera e chat e assume mouse e teclado quando recebe o controle. Funciona entre Windows e Mac, em qualquer combinação.
 
@@ -13,7 +13,7 @@ Produção musical a distância: quem hospeda roda a DAW (FL Studio, Ableton...)
 | Mac Intel | [SessionBridge-mac-x64.dmg](https://github.com/fgrhbtz/sessionbridge-teste/releases/latest/download/SessionBridge-mac-x64.dmg) |
 | Manual (3 páginas) | [Manual-SessionBridge.pdf](https://github.com/fgrhbtz/sessionbridge-teste/releases/latest/download/Manual-SessionBridge.pdf) |
 
-Use a versão mais nova do seu sistema: **0.4.2 no Windows** e **0.4.1 no Mac** (a 0.4.2 do Mac sai em seguida; as duas funcionam juntas na mesma sala). Quem ainda está na 0.4.0 consegue entrar, mas sem as novidades abaixo; quem está na 0.3 entra sem câmeras e sem a lista de participantes.
+Use a versão mais nova do seu sistema: **0.5.3 no Windows** e **0.4.1 no Mac** (os `.dmg` são os mesmos da 0.4.1; a versão nova do Mac sai em seguida). Para testar, os dois lados no Windows devem estar na 0.5.3. Mac (0.4.1) com Windows (0.5.3) na mesma sala ainda não foi testado.
 
 O app ainda não é assinado:
 - **Windows:** na tela azul, "Mais informações" › "Executar assim mesmo".
@@ -27,6 +27,16 @@ O app ainda não é assinado:
 4. Liguem o microfone ("Ligar microfone"), de preferência com fone de ouvido, e produzam uns 15–20 minutos passando o controle de um para o outro.
 
 A primeira conexão do dia pode levar até 1 minuto (o servidor está acordando).
+
+## Novidades da 0.5.3 (Windows)
+
+- **Conta WavBox:** "Entrar com o WavBox" no app. Sem plano pago, 1 hora por dia de sessão.
+- **Sessão ligada à faixa:** o botão "Sessão ao vivo" do WavBox abre o app já hospedando, e o histórico da sessão fica na faixa.
+- **Convite "só assistir":** quem recebe o convite público da faixa entra só para ver e ouvir.
+- **Convidado pelo navegador:** dá para entrar numa sessão sem instalar nada, pelo link do convite.
+- **Só a DAW:** quem hospeda manda só a janela da DAW, e o convidado a vê em tela cheia.
+- **Sala que volta sozinha** depois de suspender o PC ou de uma queda curta de internet (até 30 min), com o mesmo código.
+- **Idiomas:** português, inglês e espanhol.
 
 ## Novidades da 0.4.2 (Windows)
 
